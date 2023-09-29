@@ -9,7 +9,7 @@
 > - [Convenciones y adopciones](https://github.com/IngCarlaPezzone/Probando_project/wiki/Convenciones)
 
 ## Henry Proyect
-####  [Henry Proyect]()
+####  [][Henry Proyect](https://github.com/IngCarlaPezzone/Probando_project/wiki/HenryProyect)
 
 > - [Design Thinking](https://github.com/IngCarlaPezzone/Probando_project/wiki/DesignThinking)
 > - [LLM & Prompting](https://github.com/IngCarlaPezzone/Probando_project/wiki/LLM&Promptimg)
