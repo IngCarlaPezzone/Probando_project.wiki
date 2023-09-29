@@ -9,14 +9,14 @@
 > - [Convenciones y adopciones](https://github.com/IngCarlaPezzone/Probando_project/wiki/Convenciones)
 
 ## Henry Proyect
-> - [Henry Proyect]()
+####  [Henry Proyect]()
 
-> - [Design Thinking]()
-> - [LLM & Prompting]()
-> - [API de OpenAI]()
-> - [Judini & LangChain]()
-> - [Arquitectura y Casos de uso]()
-> - [Extra - Guía de Pitch]()
+> - [Design Thinking](https://github.com/IngCarlaPezzone/Probando_project/wiki/DesignThinking)
+> - [LLM & Prompting](https://github.com/IngCarlaPezzone/Probando_project/wiki/LLM&Promptimg)
+> - [API de OpenAI](https://github.com/IngCarlaPezzone/Probando_project/wiki/APIdeOpenAI)
+> - [Judini & LangChain](https://github.com/IngCarlaPezzone/Probando_project/wiki/JudiniLangChai)
+> - [Arquitectura y Casos de uso](https://github.com/IngCarlaPezzone/Probando_project/wiki/ArquitecturaYCasosDeUso)
+> - [Extra - Guía de Pitch](https://github.com/IngCarlaPezzone/Probando_project/wiki/Extra-GuiaDePitch)
 
 ## Stack Tecnológico
 > - [Stack tecnológico](https://github.com/IngCarlaPezzone/Probando_project/wiki/StackTecnologico#stack-tecnolog%C3%ADco)
