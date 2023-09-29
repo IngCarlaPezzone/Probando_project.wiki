@@ -6,7 +6,7 @@
 
 ## Idioma
 
-- T**odo en el código, incluyendo clases, variables, constantes en inglés**
+- **Todo en el código, incluyendo clases, variables, constantes en inglés**
 - Readme y notebooks **español**
 
 Inglés para:
@@ -136,6 +136,7 @@ None
 - Una vez que está aprobado, se recomienda que el **autor del PR sea quien lo mergee**.
 
 ⚠️ *El code review no supone entender hasta el último detalle cada línea de código ajena pero, sí incentiva a que tengamos una visión global del proyecto; queremos tener una idea clara de las partes que lo componen y cómo se relacionan.*
+
 
 ## Workflow en Github
 
