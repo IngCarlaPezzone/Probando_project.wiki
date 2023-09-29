@@ -151,23 +151,8 @@ None
 
 | Nombre | Me Gusta 😄 | No me Gusta 😒 |
 | --- | --- | --- |
-| Carla | Machine Learning, 
-deploy del modelo,
-documentar,
-organizar | KPI
-Dashboard
-Video |
+| Carla | Machine Learning, deploy del modelo, documentar, organizar | KPI Dashboard Video |
 | Jerson | Machine Learning, BI, Data Analytics, KPI’s |  |
-| René | Desarrollo Web  y Deploy
-Data Engineer
-ML
-Video
- | KPIs
-Dashboard
-Storytelling (si me gusta pero no le se ) |
-| Jeremías | Data Analytics
-KPIs
-Dashboard |  |
-| David | BI - Data Analytics / ML
-Video | No se jaja |
-|  |  |  |
+| René | Desarrollo Web  y Deploy, Data Engineer, ML, Video| KPIs Dashboard Storytelling (si me gusta pero no le se ) |
+| Jeremías | Data Analytics, KPIs, Dashboard |  |
+| David | BI - Data Analytics / ML, Video | No se jaja |
