@@ -17,7 +17,8 @@
 > - [Judini & LangChain](https://github.com/IngCarlaPezzone/Probando_project/wiki/JudiniLangChai)
 > - [Arquitectura y Casos de uso](https://github.com/IngCarlaPezzone/Probando_project/wiki/ArquitecturaYCasosDeUso)
 > - [Extra - Guía de Pitch](https://github.com/IngCarlaPezzone/Probando_project/wiki/Extra-GuiaDePitch)
-> - [Documentación Django]([https://](https://github.com/IngCarlaPezzone/Probando_project/wiki/Documentaci%C3%B3nDjango))
+> - [Documentación Django](https://github.com/IngCarlaPezzone/Probando_project/wiki/Documentaci%C3%B3nDjango)
+> -- [La carpeta Core](https://github.com/IngCarlaPezzone/Probando_project/wiki/LaCarpetaCore)
 
 ## Stack Tecnológico
 > - [Stack tecnológico](https://github.com/IngCarlaPezzone/Probando_project/wiki/StackTecnologico#stack-tecnolog%C3%ADco)
