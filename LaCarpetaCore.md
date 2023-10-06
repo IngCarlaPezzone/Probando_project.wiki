@@ -23,15 +23,15 @@ En **templates** se deben colocar todos los archivos estaticos, los cuales son p
 
 Se tienen ademas archivos dentro de core que son los siguientes:
 
-- __init.py__
-- **.env**
-- admin.py 
+-  ´__init.py__´
+-  .env
+-  admin.py 
 - apps.py 
-- **forms.py**
-- **models.py**
+- * **forms.py**
+- * **models.py**
 - test.py 
-- **urls.py**
-- **views.py **
+- * **urls.py**
+- * **views.py**
 
 De los anteriores solo se modifican los que estan en negritas. 
 
@@ -80,4 +80,25 @@ Este espacio se separa en dos categorias tambien las importaciones de Django y l
 Las funciones son las siguientes:
 - 
 
-### 
+### frontpage
+
+Funcion que hace la pagina principal
+
+### signup
+
+Funcion que genera la forma de registro, ademas de colocar dentro de la DB a los usuarios nuevos
+
+### chat
+
+La funcion principal que nos genera la pagina del chat permite el input por parte de los usuarios y el output del modelo
+
+### CargaDocumental
+
+La funcion que nos da la pagina para cargar documentos y su gestión
+
+### AI_GGML
+
+Esta es la primer funcion que no genera una pagina nueva sino utiliza la pagina de chat y retorna en ella.
+
+Esta funcion carga el modelo, permite que las queries del usuario sean ingestadas al modelo.
+
